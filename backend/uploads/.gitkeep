@@ -1,0 +1,8 @@
+# Dossier uploads
+
+Ce dossier contient les fichiers uploadés (pièces jointes des interventions).
+
+Les fichiers sont automatiquement sauvegardés ici lors de l'upload via l'API.
+
+## Accès
+Les fichiers sont accessibles publiquement via : `http://localhost:4000/uploads/<filename>`
